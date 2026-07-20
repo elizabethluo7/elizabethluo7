@@ -1,16 +1,23 @@
-## Hi there 👋
+## Elizabeth Luo
 
-<!--
-**elizabethluo7/elizabethluo7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bioengineering student and Robotics MSE candidate at the University of Pennsylvania intersted in medical robotics, assistive technology, and human-machine interfaces. 
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working on:
+- Research Assistant, AMP Lab (Autonomous Manipulation @ Penn) 
+  - Developing robotic packing algorithms that combine vision-language models (VLMs), task planning, and robotic manipulation to efficiently pack objects of varying shapes and sizes while accounting for physical constraints such as weight, density, stability, and fragility.
+
+
+## Technical skills:
+Languages
+- Python, Java, R, MATLAB
+  
+Software
+- ROS, OpenCV, PyTorch, Git, Docker
+  
+Hardware
+- Microcontrollers,Arduino, CAD (Onshape), rapid prototyping
+
+## Contact
+- Email: eluo@engineering.upenn.edu
+- LinkedIn: https://www.linkedin.com/in/elizabeth-luo-a66438337/
