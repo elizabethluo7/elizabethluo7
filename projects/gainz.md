@@ -1,13 +1,19 @@
 # gAInz · Exercise feedback from a webcam
 
-**CIS 5810 · Team project · Flask, MediaPipe, OpenAI API**
+**CIS 5810 · Team project · Flask, MediaPipe BlazePose, FastDTW, OpenAI API**
 
-Two people can perform the same squat at different speeds. Comparing the same frame number in both videos can put one person at the bottom of the movement and the other halfway back up.
+A shoulder press can look uneven when the camera is off to one side. We wanted to distinguish changes in form from changes in viewpoint, so we recorded presses at 0°, 45° and 90° and varied the distance to the camera.
 
-Our web app used pose landmarks and dynamic time warping to align movement sequences with instructor examples. We worked with squats, overhead presses and jumping jacks. I worked on comparing user movements with reference form and testing how changes in form and camera angle affected tracking.
+## What I built
 
-We used retrieval-augmented generation to turn pose-derived measurements into personalized feedback. A useful test was to repeat an exercise from another angle and examine whether the apparent difference came from the movement or the camera viewpoint.
+I evaluated MoveNet and BlazePose, worked on aligning the user’s pose with the instructor’s, and built the interface for recording or uploading a video. I also integrated retrieval-augmented feedback with the movement analysis. After each recording, users could watch their tracked movement alongside the instructor’s demo and read coaching suggestions.
 
-[Team repository and demo deck](https://github.com/jimena-olr/gAInz_cis5810)
+## Comparing two repetitions
 
-[Back to portfolio](https://github.com/elizabethluo7)
+1. **Viewpoint.** BlazePose estimates 33 landmarks per frame. We matched torso lengths and used Kabsch alignment on relatively stable joints to account for camera position and orientation.
+2. **Timing.** We used FastDTW to align joint-angle sequences so that a slower press could still be compared with a faster demonstration.
+3. **Form.** For presses we examined elbow and shoulder angles and forearm asymmetry. For squats we compared the angle at each knee using the hip, knee and ankle landmarks.
+
+We tested shoulder presses, squats and jumping jacks. Feedback came after recording, and poor landmark tracking could still lead to misleading advice.
+
+[Team repository and demo deck](https://github.com/jimena-olr/gAInz_cis5810) · [Back to portfolio](https://github.com/elizabethluo7)

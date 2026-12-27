@@ -17,8 +17,9 @@ At [Autonomous Manipulation @ Penn](https://github.com/elizabethluo7/robo), I’
 ## Applied AI and software
 
 - [Semantic search for Penn Dining](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/search.md) — Distilling a smaller, faster retrieval model and measuring relevance with human judgments.
-- [gAInz](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/gainz.md) — Comparing exercise form from a webcam with reference movements and generating feedback.
-- [Predicting match outcomes](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/prediction.md) — Evaluating classifiers on imbalanced data.
+- [gAInz](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/gainz.md) — Aligning webcam and trainer videos across camera angles and movement speeds.
+- [Predicting match outcomes](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/prediction.md) — Investigating why a 60% accurate decision tree missed positive matches.
+- [Network diffusion](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/network.md) — Comparing how far information spread from different starting points in a 300-node graph.
 - [Pennstagram](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/social.md) — Spark recommendations, semantic search and real-time chat.
 - [Scout](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/scout.md) — AI-assisted development of a local job search and résumé review tool.
 
