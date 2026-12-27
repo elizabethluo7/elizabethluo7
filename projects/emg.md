@@ -4,6 +4,8 @@
 
 Our team built a game for practicing wrist extension. A brief contraction made the bird jump, a sustained contraction kept it climbing, and a motorized counter tracked progress through six obstacles. I helped assemble the hardware and worked on the enclosure.
 
+![The bird clears a pipe beside a live forearm EMG trace as the mechanical counter advances](emg.gif)
+
 ## Turning a contraction into a jump
 
 We amplified, filtered and rectified the signal from forearm electrodes. An Arduino sent the measurements over Bluetooth to a Raspberry Pi, which displayed the live signal alongside the game.
