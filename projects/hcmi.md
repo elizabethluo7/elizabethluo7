@@ -4,6 +4,8 @@
 
 Our team built a device that used a cockroach leg and a motorized sliding platform to mimic two touchscreen gestures. A sustained forearm contraction triggered a scrolling motion. An audio cue triggered a double tap.
 
+![EMG-triggered platform motion and synchronized browser scrolling](hcmi.gif)
+
 ## Where the physical interface broke down
 
 We could make the leg move consistently, but it exerted too little force to activate the touchscreen reliably. Conductive film, added weight and multiple legs didn’t solve the problem.
