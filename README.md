@@ -19,7 +19,7 @@ At [Autonomous Manipulation @ Penn](https://github.com/elizabethluo7/robo), I’
 - [Semantic search for Penn Dining](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/search.md) — Distilling a smaller, faster retrieval model and measuring relevance with human judgments.
 - [gAInz](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/gainz.md) — Comparing exercise form from a webcam with reference movements and generating feedback.
 - [Predicting match outcomes](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/prediction.md) — Evaluating classifiers on imbalanced data.
-- [Full-stack social application](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/social.md) — REST APIs, relational data and authentication.
+- [Pennstagram](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/social.md) — Spark recommendations, semantic search and real-time chat.
 - [Scout](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/scout.md) — AI-assisted development of a local job search and résumé review tool.
 
 ## Technical skills
