@@ -10,7 +10,11 @@ At [Autonomous Manipulation @ Penn](https://github.com/elizabethluo7/robo), I’
 | --- | --- |
 | **[Robot learning and failure recovery](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/stacking.md)** · Raised simulated stacking performance from 1.41 to 1.94 boxes per run with 78% less compute. | **[MOSAIC](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/mosaic.md)** · Evaluated personalized elbow movement classification using surface EMG from 10 stroke survivors. |
 | **[Franka Panda pick and place](https://github.com/elizabethluo7/MEAM_5200_Pick_and_Place_Final_Project)** · Calibrated a physical arm and tuned grasps for a rotating platform. | **[Finger movement decoding](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/ecog.md)** · Predicted continuous movement from cortical recordings and evaluated it against a data glove. |
-| **[Visual localization](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/localization.md)** · Estimated campus coordinates from images with 24.8 m mean error. | **[EMG game controller](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/emg.md)** · Used muscle activity as input to a rehabilitation game. |
+| **[Visual localization](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/localization.md)** · Estimated campus coordinates from images with 24.8 m mean error. | **[EMG game controller](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/emg.md)** · Detected 292 of 300 intended jumps in a wrist exercise game. |
+
+**[ModuLeg prosthetic foot](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/moduleg.md)** — Built a tilt-triggered ankle stop and modular leg sections to accommodate growth.
+
+**[Muscle and audio control](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/hcmi.md)** — Synchronized a motorized cockroach-leg mechanism with browser gestures and compared false triggers across inputs.
 
 [Watch the Franka hardware demo](https://github.com/elizabethluo7/MEAM_5200_Pick_and_Place_Final_Project#picking-and-stacking-moving-blocks-with-a-franka-panda) · [Accessible toy controller](https://github.com/elizabethluo7/BE_5210_Toy_Accessibility_Rewire) · [Embedded fermentation monitor](https://github.com/elizabethluo7/elizabethluo7/blob/main/projects/monitor.md)
 

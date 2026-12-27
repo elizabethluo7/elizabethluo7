@@ -1,11 +1,25 @@
-# Muscle activity as a game controller
+# A wrist exercise game controlled by muscle activity
 
-**Bioelectronics · Surface EMG · Raspberry Pi**
+**Surface EMG · Analog circuits · Arduino · Raspberry Pi**
 
-I built a real-time interface that used muscle activity to control a rehabilitation game. Custom hardware captured EMG signals, and a Raspberry Pi processed the measurements and translated them into game inputs.
+Our team built a game for practicing wrist extension. A brief contraction made the bird jump, a sustained contraction kept it climbing, and a motorized counter tracked progress through six obstacles. I helped assemble the hardware and worked on the enclosure.
 
-The project connected three tasks that can be tested separately. Does the hardware pick up a change in muscle activity? Does the signal processing preserve that change? Does the game respond when the player expects it to?
+## Turning a contraction into a jump
 
-A related project, [MOSAIC](mosaic.md), explores a more demanding control problem, distinguishing intended movements and rest across users.
+We amplified, filtered and rectified the signal from forearm electrodes. An Arduino sent the measurements over Bluetooth to a Raspberry Pi, which displayed the live signal alongside the game.
 
-[Back to portfolio](https://github.com/elizabethluo7)
+We set a threshold for each player at the start of a session. A single contraction could otherwise register as several jumps, so we added a short interval after a trigger before accepting another jump. We tested sustained movement separately to check that players could still keep the bird climbing.
+
+## Testing the controls
+
+Three team members completed 900 test windows in total.
+
+| Intended input | Observed response | Rate |
+| --- | --- | ---: |
+| Brief contraction | 292 jumps in 300 attempts | 97.3% |
+| Sustained contraction | 299 continued climbs in 300 attempts | 99.7% |
+| Rest | 4 unintended jumps in 300 windows | 1.3% |
+
+These tests measured controller reliability. We did not evaluate clinical rehabilitation outcomes.
+
+[Related project · MOSAIC rehabilitation brace](mosaic.md) · [Back to portfolio](https://github.com/elizabethluo7)
